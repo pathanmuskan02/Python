@@ -22,7 +22,7 @@ boole1 = True
 boole2 = False
 print(boole1 + boole2)
 
-#Mapping Data type - Dictionary
+# Mapping Data type - Dictionary
 d = {"name":"codegnan",
      "Location":"Hyd",
      "Branch":4}
