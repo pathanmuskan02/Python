@@ -56,7 +56,7 @@ n2 = 3.5
 n3 = n1 + n2
 print(n3,type(n3))
 
-str1 = "Muuskaan"
+str1 = "Muuskaaan"
 print(str1)
 lst2 = list(str1)
 print(lst2)
