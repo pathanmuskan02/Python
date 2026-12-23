@@ -24,5 +24,5 @@ from functools import reduce
 addition = reduce(lambda x,y: x+y, nums)
 # conditional statement using lambda
 nums = [1,2,3,4]
-even_odd = map(lambda x :'even' if x%2==0 else 'odd' , nums) #we can take both if else in same line
+even_odd = map(lambda x :'even' if x%2==0 else 'odd' , nums) # we can take both if else in same line
 print(list(even_odd))
